@@ -4,7 +4,8 @@
    - indicate the type of tiles
    - also used for spawners
 - 3 bit flags (door at top, door at bottom, must be a corner)
-- 5 bit of _clutter level"
+  - note: chunks with only a door at the bottom are _not_ allowed
+- 5 bit of _clutter level
 
 Total: 33 bytes
 
