@@ -1,4 +1,4 @@
-## Chunk:
+## Chunk
 - 8x8 tiles
 - 1 tile = 4 bits
    - indicate the type of tiles
@@ -7,3 +7,11 @@
 - 5 bit of _clutter level"
 
 Total: 33 bytes
+
+## Small/Big Room
+
+- four doors = 2 bytes (4 bits / door)
+  - 1 bit : door open / not open
+  - 3 bits : key needed to open the door (one-hot encoded)
+  - note: 1111 = no door
+
