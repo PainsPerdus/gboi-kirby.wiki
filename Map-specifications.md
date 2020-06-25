@@ -5,7 +5,7 @@
    - also used for spawners
 - 3 bit flags (door at top, door at bottom, must be a corner)
   - note: chunks with only a door at the bottom are _not_ allowed
-- 5 bit of _clutter level
+- 5 bit of clutter level
 
 Total: 33 bytes
 
