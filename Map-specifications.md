@@ -8,10 +8,12 @@
 
 Total: 33 bytes
 
-## Small/Big Room
+## Small/Big common room
 
 - four doors = 2 bytes (4 bits / door)
   - 1 bit : door open / not open
   - 3 bits : key needed to open the door (one-hot encoded)
   - note: 1111 = no door
+- 16×16 or 24×24 tiles
+  - 1 tile = 4 bits
 
