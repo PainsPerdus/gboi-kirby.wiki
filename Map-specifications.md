@@ -9,6 +9,8 @@
 
 Total: 33 bytes
 
+Note: in their compact format, chunks must be **sorted** by clutter level in ascending order.
+
 ## Small/Big common room
 
 - four doors = 2 bytes (4 bits / door)
